@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Wallet with a coin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6fb2"/>
+      <stop offset="1" stop-color="#1f4e86"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M15 25h31.5a4.5 4.5 0 0 1 4.5 4.5V45a4.5 4.5 0 0 1-4.5 4.5H15A4.5 4.5 0 0 1 10.5 45V22a4.5 4.5 0 0 1 4.5-4.5h25"
+        fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 32.5h11v10.5H40a5.25 5.25 0 0 1 0-10.5Z" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="24" cy="18" r="6.5" fill="#f2b84b" stroke="#ffffff" stroke-width="2.4"/>
+  <path d="M24 15.4v5.2M22.2 16.8h2.5a1.6 1.6 0 0 1 0 3.2h-2.5" fill="none" stroke="#7a4a06" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek balance and cost",
+    "description": "Shows the signed-in DeepSeek account balance under the composer and estimates the cost of every model call from token usage.",
+    "detail": "docs/DETAIL.md"
+  }
+}
